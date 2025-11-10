@@ -1,18 +1,27 @@
-# React + Vite
+# Pose and Meme It
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Pose and Meme It is a fun web application that uses pose detection to match your body language or gestures to popular internet memes. Using your webcam, the app analyzes your pose in real-time and displays a meme that matches your detected gesture.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Real-time pose detection using MediaPipe
+- Meme matching based on detected poses (e.g., Roll Safe, Shocked, Ashamed)
+- Custom meme creation and display
+- Interactive camera view and pose instructions
+- Modern React UI with Vite for fast development
 
-## React Compiler
+## Project Structure
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- `src/components/`: React components for camera, meme display, forms, and pose instructions
+- `src/hooks/`: Custom hooks for camera access
+- `src/utils/`: Utility functions for pose detection and MediaPipe configuration
+- `public/`: Static assets and images
+- `index.html`, `vite.config.js`, `eslint.config.js`: Project configuration files
 
-Note: This will impact Vite dev & build performances.
+## Getting Started
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Install dependencies:  
+   `npm install`
+2. Start the development server:  
+   `npm run dev`
+3. Open your browser and allow camera access to start matching poses to memes!
